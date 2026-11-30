@@ -4,7 +4,7 @@ import yaml
 from cnn_classification import logger
 import json
 import joblib 
-from ensure import ensure_annotation 
+from ensure import ensure_annotations
 
 from box import ConfigBox 
 
@@ -15,7 +15,7 @@ import base64
 
 
 
-@ensure_annotation
+@ensure_annotations
 def read_yaml(path_to_yaml:Path) -> ConfigBox:
     """read yaml file returns
     
@@ -46,7 +46,7 @@ def read_yaml(path_to_yaml:Path) -> ConfigBox:
 
 
 
-@ensure_annotation
+@ensure_annotations
 def create_directories(
     path_to_directories: list,
     verbose=True
@@ -72,7 +72,7 @@ def create_directories(
 
 
 # Load JSON file
-@ensure_annotation
+@ensure_annotations
 def load_json(path: Path) -> ConfigBox:
     """
     Load JSON file and return ConfigBox.
@@ -93,7 +93,7 @@ def load_json(path: Path) -> ConfigBox:
 
 
 # Save binary file
-@ensure_annotation
+@ensure_annotations
 def save_bin(data: Any, path: Path):
     """
     Save Python object as binary file.
@@ -107,7 +107,7 @@ def save_bin(data: Any, path: Path):
 
 
 # Load binary file
-@ensure_annotation
+@ensure_annotations
 def load_bin(path: Path) -> Any:
     """
     Load binary file.
@@ -123,7 +123,7 @@ def load_bin(path: Path) -> Any:
 
 
 # Get file size
-@ensure_annotation
+@ensure_annotations
 def get_size(path: Path) -> str:
     """
     Get file size in KB.

@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: cnnClassifier
+Version: 0.1.0
+Summary: Chicken Disease Classification using CNN and Deep Learning
+Home-page: https://github.com/PareshParmar716/Chicken-Disease-Classification
+Author: PareshParmar716
+Author-email: pp6003271@gmail.com
+Project-URL: Bug Tracker, https://github.com/PareshParmar716/Chicken-Disease-Classification/issues
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: project-url
+Dynamic: requires-python
+Dynamic: summary
+
+# Chicken-Disease-Classification

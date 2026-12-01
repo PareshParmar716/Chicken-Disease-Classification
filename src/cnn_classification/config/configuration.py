@@ -1,6 +1,9 @@
 from cnn_classification.constants import *
 from cnn_classification.utils.common import read_yaml,create_directories
-from cnn_classification.entity.config_entity import DataIngestionConfig
+from cnn_classification.entity.config_entity import (
+    DataIngestionConfig,
+    PrepareBaseModelConfig,
+)
 
 
 
@@ -31,3 +34,21 @@ class ConfigurationManager:
         )
 
         return data_ingestion_config
+
+
+    def get_prepare_base_model_config(self) -> PrepareBaseModelConfig:
+        config = self.config.prepare_base_model
+
+        root_dir = ROOT_DIR / Path(config.root_dir)
+        create_directories([root_dir])
+
+        return PrepareBaseModelConfig(
+            root_dir=root_dir,
+            base_model_path=ROOT_DIR / Path(config.base_model_path),
+            updated_base_model_path=ROOT_DIR / Path(config.updated_base_model_path),
+            params_image_size=self.params.IMAGE_SIZE,
+            params_learning_rate=self.params.LEARNING_RATE,
+            params_include_top=self.params.INCLUDE_TOP,
+            params_weights=self.params.WEIGHTS,
+            params_classes=self.params.CLASSES,
+        )

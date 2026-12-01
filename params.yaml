@@ -1,1 +1,70 @@
-key: value
+
+# VGG16 Transfer Learning Parameters
+
+AUGMENTATION: True
+
+IMAGE_SIZE: [224, 224, 3]
+
+BATCH_SIZE: 10
+
+EPOCHS: 10
+
+LEARNING_RATE: 0.0001
+
+WEIGHTS: "imagenet"
+
+INCLUDE_TOP: False
+
+DROPOUT_RATE: 0.4
+
+DENSE_UNITS: 256
+
+NUM_CLASSES: 4
+
+OPTIMIZER: "Adam"
+
+LOSS: "categorical_crossentropy"
+
+ACTIVATION: "softmax"
+
+POOLING: "avg"
+
+# Fine Tuning Parameters
+
+FINE_TUNING: True
+
+FINE_TUNE_EPOCHS: 4
+
+FINE_TUNE_LEARNING_RATE: 0.00001
+
+UNFREEZE_LAYERS: "block5"
+
+# Training Callbacks
+
+EARLY_STOPPING: True
+
+PATIENCE: 5
+
+REDUCE_LR: True
+
+REDUCE_LR_FACTOR: 0.2
+
+REDUCE_LR_PATIENCE: 2
+
+MIN_LR: 0.0000001
+
+MODEL_CHECKPOINT: "best_vgg16.keras"
+
+# Regularization
+
+BATCH_NORMALIZATION: True
+
+WEIGHT_DECAY: 0.0001
+
+CLASSES: 4
+
+
+# Evaluation
+
+METRICS:
+  - accuracy
